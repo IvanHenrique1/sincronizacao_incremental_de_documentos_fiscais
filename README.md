@@ -4,6 +4,8 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14-blue?style=for-the-badge&logo=postgresql)
 ![Selenium](https://img.shields.io/badge/Selenium-4-green?style=for-the-badge&logo=selenium)
 
+Projeto baseado em um problema real de integração de documentos fiscais, adaptado para demonstração com dados e credenciais anonimizados.
+
 Este projeto consiste em um pipeline de dados desenvolvido em Python para automatizar a extração, tratamento e armazenamento de notas fiscais a partir de uma plataforma web (Arquivei), com o objetivo de alimentar um dashboard em Power BI de forma quase instantânea.
 
 ## O Problema
