@@ -72,8 +72,8 @@ Siga os passos abaixo para configurar e executar o projeto.
 
 1.  **Clone o repositório:**
     ```bash
-    git clone https://github.com/seu-usuario/bot_qive.git
-    cd bot_qive
+    git clone https://github.com/IvanHenrique1/sincronizacao_incremental_de_documentos_fiscais.git
+    cd sincronizacao_incremental_de_documentos_fiscais
     ```
 
 2.  **Crie e ative um ambiente virtual (recomendado):**
