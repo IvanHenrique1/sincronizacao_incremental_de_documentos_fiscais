@@ -5,15 +5,15 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # --- Credenciais Web ---
-WEB_USER = os.getenv("WEB_USER", "planejamento@porfolio.com.br")
-WEB_PASSWORD = os.getenv("WEB_PASSWORD", "Portf0li@2030")
+ARQUIVEI_EMAIL = os.getenv("ARQUIVEI_EMAIL")
+ARQUIVEI_SENHA = os.getenv("ARQUIVEI_SENHA")
 
 # --- Configurações do Banco de Dados ---
-DB_NAME = os.getenv("DB_NAME", "supply")
-DB_USER = os.getenv("DB_USER", "postgres")
-DB_PASSWORD = os.getenv("DB_PASSWORD", "********")
-DB_HOST = os.getenv("DB_HOST", "localhost")
-DB_PORT = os.getenv("DB_PORT", "5432")
+DB_NAME = os.getenv("DB_NAME")
+DB_USER = os.getenv("DB_USER")
+DB_PASSWORD = os.getenv("DB_PASSWORD")
+DB_HOST = os.getenv("DB_HOST")
+DB_PORT = os.getenv("DB_PORT")
 
 # --- Caminhos ---
 # Define o caminho de downloads do usuário de forma dinâmica
