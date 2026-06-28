@@ -1,0 +1,21 @@
+# Core automacao e ETL
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Automacao Web
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# Banco de Dados (usando a versao binary para nao precisar de compilador C)
+psycopg2-binary>=2.9.0
+
+# Automacao de interface e area de transferencia
+pyautogui>=0.9.54
+pyperclip>=1.8.2
+
+# Agendamento (embora voce esteja usando while True, a lib esta importada)
+schedule>=1.2.0
+
+# Leitura de arquivos Excel (pandas utiliza esses motores)
+openpyxl>=3.1.0      # Para arquivos .xlsx
+xlrd>=2.0.0          # Para arquivos .xls (legado)
